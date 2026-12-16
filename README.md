@@ -7,7 +7,7 @@
 <br><br>
 
 [![Email](https://img.shields.io/badge/Email-zehranisar75%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zehranisar75@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Zehra%20Nisar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zehra-nisar-868ba3423/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Zehra%20Nisar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zehra-nisar-20e50/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-zehra--portfolio--phi.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://zehra-portfolio-phi.vercel.app)
 
 <br>
@@ -225,7 +225,7 @@ Projects built in collaboration:
 Have an idea, a product or a team that needs **AI, ML or full stack engineering**? Let's talk.
 
 [![Email](https://img.shields.io/badge/Email-zehranisar75%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zehranisar75@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zehra-nisar-868ba3423/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zehra-nisar-20e50/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-zehra--portfolio--phi.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://zehra-portfolio-phi.vercel.app)
 
 <img src="https://img.shields.io/github/followers/zehranisar?style=flat-square&logo=github&label=GitHub%20followers&color=2563EB" alt="GitHub followers"/>
